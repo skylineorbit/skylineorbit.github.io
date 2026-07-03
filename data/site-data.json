@@ -7,7 +7,11 @@
         "sub": "inference engine",
         "tag": "active dev",
         "desc": "Hand-rolled C++ inference engine with tuned SIMD kernels, a lockless KV cache, and multi-backend CMake support — a llama.cpp alternative built for control.",
-        "chips": ["C++", "SIMD", "CMake"],
+        "chips": [
+          "C++",
+          "SIMD",
+          "CMake"
+        ],
         "icon": "cube",
         "downloadUrl": "https://github.com/skylineorbit/AXON/releases/latest/download/AXON-Setup.exe",
         "sourceUrl": "https://github.com/skylineorbit/AXON"
@@ -18,7 +22,11 @@
         "sub": "desktop app",
         "tag": "stable",
         "desc": "Electron + Flask app for running local LLMs — ZigZag decoding, streaming chat with auto-run code blocks, web search, and an agentic loop, offline by default.",
-        "chips": ["Electron", "Flask", "Local LLM"],
+        "chips": [
+          "Electron",
+          "Flask",
+          "Local LLM"
+        ],
         "icon": "refresh",
         "downloadUrl": "https://github.com/skylineorbit/llm-studio/releases/latest/download/LLMStudio-Setup.exe",
         "sourceUrl": "https://github.com/skylineorbit/llm-studio"
@@ -29,7 +37,10 @@
         "sub": "model platform",
         "tag": "beta",
         "desc": "Electron app for browsing, serving, and pricing AI models — a full model catalog, docs, and pricing built into a native desktop shell.",
-        "chips": ["Electron", "AI Platform"],
+        "chips": [
+          "Electron",
+          "AI Platform"
+        ],
         "icon": "brackets",
         "downloadUrl": "https://github.com/skylineorbit/CodeForge/releases/latest/download/CodeForge-Setup.exe",
         "sourceUrl": "https://github.com/skylineorbit/CodeForge"
@@ -40,7 +51,10 @@
         "sub": "",
         "tag": "tool",
         "desc": "A React UI that visualizes how a context window fills and fades — timeline grouping, token fill indicators, automatic aging of older messages.",
-        "chips": ["React", "Visualization"],
+        "chips": [
+          "React",
+          "Visualization"
+        ],
         "icon": "list",
         "downloadUrl": "https://github.com/skylineorbit/context-window-memory-manager/releases/latest/download/ContextWindowMemoryManager-Setup.exe",
         "sourceUrl": "https://github.com/skylineorbit/context-window-memory-manager"
@@ -53,7 +67,11 @@
         "sub": "any-to-any transfer",
         "tag": "new",
         "desc": "Phone → phone, PC → PC, or phone → PC, all over WiFi, direct between devices. Files move as raw bytes with no recompression, so photos, video, and audio land at full original quality. End-to-end encrypted, no server in between.",
-        "chips": ["WiFi Direct", "Lossless", "E2E Encrypted"],
+        "chips": [
+          "WiFi Direct",
+          "Lossless",
+          "E2E Encrypted"
+        ],
         "icon": "wifi",
         "downloadUrl": "https://github.com/skylineorbit/OrbitLink/releases/latest/download/OrbitLink-Setup.exe",
         "sourceUrl": "https://github.com/skylineorbit/OrbitLink"
@@ -64,7 +82,10 @@
         "sub": "v1",
         "tag": "stable",
         "desc": "LAN-based phone-to-PC file transfer with AES-256 encryption. No cloud hop — your files move only across your own network.",
-        "chips": ["LAN", "AES-256"],
+        "chips": [
+          "LAN",
+          "AES-256"
+        ],
         "icon": "usb",
         "downloadUrl": "https://github.com/skylineorbit/QbitFlow/releases/latest/download/QbitFlow-Setup.exe",
         "sourceUrl": "https://github.com/skylineorbit/QbitFlow"
@@ -75,7 +96,11 @@
         "sub": "v1",
         "tag": "stable",
         "desc": "Encrypted peer-to-peer file transfer over LAN, written in Go — mDNS discovery with ECDH key exchange and AES-256-GCM.",
-        "chips": ["Go", "mDNS", "ECDH"],
+        "chips": [
+          "Go",
+          "mDNS",
+          "ECDH"
+        ],
         "icon": "triangle",
         "downloadUrl": "https://github.com/skylineorbit/PeerPipe/releases/latest/download/PeerPipe-Setup.exe",
         "sourceUrl": "https://github.com/skylineorbit/PeerPipe"
@@ -84,7 +109,7 @@
   },
   "changelog": [
     {
-      "version": "v0.9.0",
+      "version": "v1.9.0",
       "date": "Jun 2026",
       "project": "OrbitLink",
       "notes": [
